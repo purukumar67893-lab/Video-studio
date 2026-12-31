@@ -1,0 +1,6 @@
+{
+  "name": "VoiceStudio",
+  "description": "AI voice production studio for speech synthesis, voice design, multilingual dubbing, audio transcription, and multi-speaker stories.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
